@@ -67,18 +67,17 @@ There will be a few demonstration packages in the near future when version 1 of 
 
 ### What does it look like?
 
-`
-Package Name/
-    Binaries/
-        Triad/ <- perhaps
-        OS Name/ <- from uname
-            Architecture/ <- from $ARCH
-                program.elf
-                program.macho
-                program.exe
-    Libraries/
-        <- Same as above
-    Resources/
-        <- Sprites, sounds, OS-independent materials
-    Sources/
-        <- for building, optional
+    Package Name/
+        Binaries/
+            Triad/ <- perhaps
+            OS Name/ <- from uname
+                Architecture/ <- from $ARCH
+                    program.elf
+                    program.macho
+                    program.exe
+        Libraries/
+            <- Same as above
+        Resources/
+            <- Sprites, sounds, OS-independent materials
+        Sources/
+            <- for building, optional
