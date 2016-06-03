@@ -76,7 +76,12 @@ There will be a few demonstration packages in the near future when version 1 of 
                     program.macho
                     program.exe
         Libraries/
-            <- Same as above
+            Triad/ <- perhaps
+            OS Name/ <- from uname
+                Architecture/ <- from $ARCH
+                    library.so
+                    library.dylib
+                    library.dll
         Resources/
             <- Sprites, sounds, OS-independent materials
         Sources/
